@@ -1,4 +1,4 @@
-name: Docker Image CI
+name: Build Docker Images
 
 on:
   push:
@@ -17,7 +17,7 @@ jobs:
 
     strategy:
       matrix:
-        images: [golangci, superset, hugo-nginx]
+        images: [golangci, superset, hugo-nginx, node-ci]
 
     steps:
     - uses: actions/checkout@v4
