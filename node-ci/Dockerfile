@@ -7,3 +7,5 @@ RUN apt-get update \
 RUN npx get-pnpm \
     && npm install --global eas-cli firebase-tools \
     && npm cache clean --force
+
+ENV PATH="/root/.local/share/pnpm/bin:${PATH}"
